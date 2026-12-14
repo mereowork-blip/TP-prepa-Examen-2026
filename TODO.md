@@ -15,15 +15,15 @@
 
 | Champ | Valeur |
 |---|---|
-| Étudiant 1 : nom, prénom | |
-| Étudiant 1 : numéro étudiant | |
-| Étudiant 1 : user Git | |
-| Étudiant 2 : nom, prénom | |
-| Étudiant 2 : numéro étudiant | |
-| Étudiant 2 : user Git | |
-| SGBD choisi (MySQL ou PostgreSQL) | |
-| Lien du dépôt Git | |
-| Date de dernière mise à jour | |
+| Étudiant 1 :  | LAIHAMBANA Andrianambinintsoa Jeremie |
+| Étudiant 1 :  | 4750 |
+| Étudiant 1 :  | jeremie00-web |
+| Étudiant 2 :  | RAKOTONDRANIVO Lahatra |
+| Étudiant 2 :  | 4915 |
+| Étudiant 2 :  | mereowork-blip |
+| SGBD choisi : | MySQL |
+| Lien du dépôt Git | https://github.com/mereowork-blip/TP-prepa-Examen-2026 |
+| Date de dernière mise à jour | 14 Decembre 2026 |
 
 ## Avancement global
 
