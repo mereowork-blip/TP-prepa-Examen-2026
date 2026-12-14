@@ -1,5 +1,6 @@
 <?php
 
 return [
-    // Configuration de l’application
+    'db_dsn' => 'sqlite:' . __DIR__ . '/../../database/base.sqlite',
+    'views_path' => __DIR__ . '/../views',
 ];

@@ -1,15 +1,11 @@
-# Flight MVC Starter
+# TP preparation examen 2026
 
-Squelette vide basé sur la structure de `flight-sqlite-demo`.
+## Installation
 
-## Dossiers
-- `app/Controllers/` : contrôleurs
-- `app/Models/` : modèles
-- `app/views/` : vues
-- `app/config/` : configuration et routes
-- `app/Middlewares/` : middlewares
-- `public/` : point d’entrée web
-- `database/` : base SQLite
+```bash
+composer install
+php database/init.php
+php -S localhost:8000 -t public
+```
 
-## Démarrage
-Installer les dépendances avec `composer install`, puis configurer `app/config/config.php`.
+Ouvrir <http://localhost:8000/> (ou `/login`) : la page lit l’utilisateur `mereo` depuis SQLite et l’affiche.
