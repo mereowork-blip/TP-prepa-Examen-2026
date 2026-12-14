@@ -17,7 +17,7 @@
 |---|---|
 | Étudiant 1 : nom, prénom | |
 | Étudiant 1 : numéro étudiant | |
-| Étudiant 1 : user Git | |
+| Étudiant 1 : us | |
 | Étudiant 2 : nom, prénom | |
 | Étudiant 2 : numéro étudiant | |
 | Étudiant 2 : user Git | |

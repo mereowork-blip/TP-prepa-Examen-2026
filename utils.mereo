@@ -1,0 +1,12 @@
+
+git checkout main
+git pull origin main
+
+git checkout -b learn_branche
+
+
+
+git add .
+git commit -m "Ajout de la fonction de calcul"
+
+git push -u origin learn_branche
